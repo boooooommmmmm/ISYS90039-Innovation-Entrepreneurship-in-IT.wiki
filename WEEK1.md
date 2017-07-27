@@ -9,3 +9,5 @@ What is value? ->relative and novel
 Innovation is not always good. -> guns
 
 Innovation can help business value increase unstable, there might have a leap.
+
+Innovation cycle: Think -> development ->   ->
