@@ -12,6 +12,23 @@ How innovation applied in IT?
 * ->Valuable Novelty that is embodied in, or enabled by, Information Technology.
 * ->Comes in three flavours: process, product, and business model.
 
+### Process
+* New ways of **doing **things in an organisational setting that are embodied or enabled by IT
+* Components, assemblies, and assemblies of assemblies
+* Typically focus on **technology adopters**
+<br> 
+
+### Product
+* New **products or services** that embodied in IT or enabled by IT. 
+* Platforms, consumer products, and enhanced services
+* Typically focus on **technology producers**
+<br> 
+
+### Digital Business Model Innovation
+* “Business model”= description of how an organisation creates, delivers, and captures value
+* A new way of creating, delivering, and capturing value that is embodied in or enabled by IT
+* Typically focus on **technology producers** – often accompanied by product innovation
+
 
  <br>  <br> 
 ## The difference between innovation and creativity -> 创新与创造的不同
