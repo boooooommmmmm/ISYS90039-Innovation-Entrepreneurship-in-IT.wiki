@@ -17,7 +17,9 @@ How innovation applied in IT?
 * Components, assemblies, and assemblies of assemblies
 * Typically focus on **technology adopters**
 <br> 
+
 ![](https://github.com/boooooommmmmm/ISYS90039-Innovation-Entrepreneurship-in-IT/blob/master/PIC/IT%20IN%20THE%20INNOVATION%20CYCLE.JPG)
+
 ### Product
 * New **products or services** that embodied in IT or enabled by IT. 
 * Platforms, consumer products, and enhanced services
