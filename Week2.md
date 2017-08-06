@@ -36,8 +36,19 @@ Improvement practices: Resequencing, Set-up time reduction, JIT supplies, “Inf
 
 
 <hr>
-Reengineering ->业务流程重组 -> not use it anymore
-many companies cannot offer it.
-IT support new processes took a long time to create.
-many failures
+
+### Reengineering 
+
+-> If you get a process don't perform, don't try to fix it. Throw out and start out a new one. <br /> 
+-> 业务流程重组  <br /> 
+-> very popular at the beginning. ->not use it anymore.<br /> 
+
+**Why do we not use it?**
+
+If you get a process don't perform, don't try to fix it. Throw out and start out a new one. <br />
+* many companies cannot offer it.<br />
+* The world change quickly.(IT services)<br />
+* Soon became synonymous with staff cuts, outsourcing, and off-shoring.<br />
+* IT support new processes took a long time to create.<br />
+* many failures <br />
 
