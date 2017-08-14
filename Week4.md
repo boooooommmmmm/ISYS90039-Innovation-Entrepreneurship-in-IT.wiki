@@ -19,8 +19,45 @@ The old measurement still has effect, the newer, the larger effect.
 
 ### Median Filter
 
-Except for outliers. computing/pick the median. Always use the value exist on the window -> doesn't create the data.    good for have sharp edge
+Except for outliers. computing/pick the median. Always use the value exist on the window -> doesn't create the data.    good for have the sharp edge
+
+---
+
+trajectory smooth, minimize the difference.
+
 
 ### Kalman Filter
 
+underlying velocity
+
+1. Make prediction most like value based on dynamic model.
+2. measure, use sensor data to correct the prediction.
+
+Dynamic model of the system
+No lag
+Tunable trade-off between model and measurement.
+Uncertainty estimate
+parameters are not intuitive
+Overshooting
+
+Bayesian
+Gaussian
+Linear
+Online
+
+
+
 ### Particle Filter
+
+Bayesian
+Gaussian or not
+Linear ot not
+Online
+
+General
+Continuous or discrete vars
+Great results
+Memory usage
+Slow
+
+
