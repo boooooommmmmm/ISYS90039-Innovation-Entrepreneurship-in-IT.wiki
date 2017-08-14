@@ -50,14 +50,21 @@ Online
 ### Particle Filter
 
 Bayesian
+
 Gaussian or not
+
 Linear ot not
+
 Online
 
 General
+
 Continuous or discrete vars
+
 Great results
+
 Memory usage
+
 Slow
 
 
