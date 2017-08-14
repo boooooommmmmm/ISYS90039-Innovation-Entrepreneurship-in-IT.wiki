@@ -9,8 +9,13 @@ Most like data will be like time serious
 ### Mean Filter
 
 Create the window of a given size, wait till window full, each value will be replaced by the mean value in the given window.
-Two problems: wait till window full -> delay of the computation. Highly outliers data will effect the accuracy?
-No sharp edges.
+
+
+Two problems: 
+
+wait till window full -> delay of the computation. 
+
+No sharp edges. -> Highly outliers data will effect the accuracy?
 
 
 ### Weighted Mean Filter
