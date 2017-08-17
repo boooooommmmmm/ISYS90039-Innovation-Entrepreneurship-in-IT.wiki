@@ -1,75 +1,40 @@
-# Challenges in Sensor Data
-Most like data will be like time serious
-1. The value of sensor data in t will strongly influence sensor at time t+1. => GPS
-2. Every sensor has sampling rate -> the data is disparate -> no idea of what happens between sampling rate.
-3. Don't have enough data point.
-4. Remove noise -> may lose some information of data.
+<hr>
+<hr>
+This lecture is talking about how to choose a gift and design think
+
+<hr>
+<hr>
+
+## Design thinking
+
+A human centred, creative problem seeking & solving framework that draws on the skills and mindsets of a designer.
+
+* Desirability -> people desire?
+* Viability -> can we earn money?
+* Feasibility -> can we overcome technical problems? 
+
+### Different Thinking of business thing and design thing
+
+* Mulity problems to one solution
+* get understood and get more problems and get more solutions
+
+### Design Thinking Principles
+
+* Empathy
+* Modelling
+* Prototyping
+* Tolerance for failure
+* Restraint
+
+### Design Thinking process
+
+* Empathize -> learn
+* Define -> create
+* Ideate -> Brainstorm
+* Prototype -> Build representation
+* Test -> share
+* If test not passes might go back to step X.
 
 
-### Mean Filter
-
-Create the window of a given size, wait till window full, each value will be replaced by the mean value in the given window.
-
-
-Two problems: 
-
-wait till window full -> delay of the computation. 
-
-No sharp edges. -> Highly outliers data will effect the accuracy?
-
-
-### Weighted Mean Filter
-
-The old measurement still has effect, the newer, the larger effect.
-
-### Median Filter
-
-Except for outliers. computing/pick the median. Always use the value exist on the window -> doesn't create the data.    good for have the sharp edge
-
----
-
-trajectory smooth, minimize the difference.
-
-
-### Kalman Filter
-
-underlying velocity
-
-1. Make prediction most like value based on dynamic model.
-2. measure, use sensor data to correct the prediction.
-
-Dynamic model of the system
-No lag
-Tunable trade-off between model and measurement.
-Uncertainty estimate
-parameters are not intuitive
-Overshooting
-
-Bayesian
-Gaussian
-Linear
-Online
-
-
-
-### Particle Filter
-
-Bayesian
-
-Gaussian or not
-
-Linear ot not
-
-Online
-
-General
-
-Continuous or discrete vars
-
-Great results
-
-Memory usage
-
-Slow
 
 
