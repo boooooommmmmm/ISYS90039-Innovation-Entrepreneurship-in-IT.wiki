@@ -63,3 +63,6 @@ Get idea -> refinement -> develop -> test
 <br />
 <br />
 ![](https://github.com/boooooommmmmm/ISYS90039-Innovation-Entrepreneurship-in-IT/blob/master/PIC/week5_1.png)
+
+<hr>
+END
