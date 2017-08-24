@@ -52,5 +52,14 @@ Get idea -> refinement -> develop -> test
 * Hedonic – aesthetic, pleasurable experiences/happiness
 
 <br />
+
+### What is important for success?
+
+* Intelligent-failure **reward** system
+* Cross-functional NPD teams
+* Productive conflict management
+* Organisational goal of creating leading-edge products and services 
+
 <br />
 <br />
+![](https://github.com/boooooommmmmm/ISYS90039-Innovation-Entrepreneurship-in-IT/blob/master/PIC/week5_1.png)
