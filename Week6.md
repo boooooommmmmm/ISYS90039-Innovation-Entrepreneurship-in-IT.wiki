@@ -1,7 +1,7 @@
 <hr>
 <hr>
 
-This is not teaching section in this week.
+there is not teaching section in this week.
 
 
 <hr>
